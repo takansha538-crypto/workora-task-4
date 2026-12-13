@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Interactive Task Board</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>✦ TaskFlow</h2>
+            <span>Stay Organized. Stay Productive.</span>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>My Task Board</h1>
+            <p>Manage your daily tasks in one place.</p>
+        </section>
+
+        <!-- Add Task Form -->
+        <section class="task-form">
+            <h2>Add a New Task</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskInput" placeholder="Enter your task..." required>
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+            </form>
+        </section>
+
+        <!-- Task Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalCount">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="activeCount">0</h3>
+                <p>Active Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="doneCount">0</h3>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="task-section">
+
+            <div class="filter-header">
+                <h2>My Tasks</h2>
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="active">
+                        Active
+                    </button>
+
+                    <button class="filter-btn" data-filter="done">
+                        Done
+                    </button>
+                </div>
+            </div>
+
+            <!-- Task List -->
+            <div id="taskList" class="task-list">
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TaskFlow. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
